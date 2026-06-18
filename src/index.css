@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Urbanist", sans-serif;
+  --font-orbitron: "Quantico", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: black;
+  color: white;
+}
+
+.neon-card {
+  background: rgba(17, 17, 17, 0.9);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.neon-card:hover {
+  box-shadow:
+    0 0 20px rgba(0,255,255,0.15),
+    0 0 50px rgba(0,255,255,0.1);
+}
+
+.glow-blue {
+  box-shadow:
+    0 0 20px rgba(59,130,246,0.5),
+    0 0 60px rgba(59,130,246,0.2);
+}
+
+.glow-red {
+  box-shadow:
+    0 0 20px rgba(239,68,68,0.5),
+    0 0 60px rgba(239,68,68,0.2);
+}
